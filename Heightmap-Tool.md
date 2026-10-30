@@ -7,7 +7,7 @@ The heightmap tool is initially hidden to stay out of the way. You can activate 
 The process of using the heightmap tool normally goes like this.
 
 You create a G-code program that works on a flat surface.
-> **Important:** Use the top of the material as the Z origin
+> **Important:** Set the Z origin at the top of the material when you generate the G-code.
 
 Place your material on the machine and establish the X and Y origin.
 
