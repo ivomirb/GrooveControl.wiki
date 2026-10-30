@@ -1,5 +1,7 @@
 The heightmap tool is originally hidden to stay out of the way. You can activate it from the **Wizards & Tools** menu. This will add a new **Heightmap** button to the 3D view. You only need to do this once.
 
+https://github.com/user-attachments/assets/85695aba-1d5c-45d9-bdf9-e4de8156ee64
+
 ## Workflow
 
 The process of using the heightmap tool normally goes like this.
@@ -18,27 +20,29 @@ When everything is set up, jog the machine to the anchor location and click on *
 
 The probe will measure the height at the anchor location and then move from point to point to sample the entire grid.
 
-<video controls width="400">
-  <source src="https://cnc.ibeltchev.com/videos/heightmap/heightmap.mp4" type="video/mp4">
-</video>
-
-Once complete, the heightmap will show up in the 3D viewport.
+Once complete, the heightmap wireframe will show up in the 3D view.
 
 You can save the heightmap for later use, or load a previously created one. The file format is a regular CSV text file. You can look at it in a text editor or Excel to see and adjust the height values.
 
 Once you are happy with the heightmap, click on the **Apply Heightmap** command. The G-code will be modified to follow the surface of the heightmap.
 
-Examine the final result before running it. Use the **View** button in the corner to toggle the visibility of the heightmap, the grid, and other graphical elements that get in the way of inspecting the new toolpath.
+Examine the final result before running it. Use the **View** button to toggle the visibility of the heightmap, the grid, and other graphical elements that get in the way. Use the **Simulate** button to preview the toolpath.
 
-Install the cutting tool, in case it is different than the one used as a probe. Go to the anchor point and measure the Z height using your usual method (Z probe, use paper, whatever you usually do).
+![Heightmap wireframe](https://github.com/ivomirb/GrooveControl/blob/master/docs/heightmap.png)
+
+Install the cutting tool in case it is different than the one used as a probe. Go to the anchor point and measure the Z height using your preferred method (Z probe, a piece of paper, whatever you usually do).
 
 Finally, run the job.
 
-The first few times you use this tool pay close attention to the cut and be ready to abort if something goes wrong.
+In case the cut involves multiple G-code files, just load them one at a time and apply the heightmap to each before running it.
+
+> **Note:** The first few times you use this tool pay close attention to the cut and be ready to abort if something goes wrong.
 
 ## Settings reference
+![Heightmap settings](https://github.com/ivomirb/GrooveControl/blob/master/docs/heightmap-settings.png)
  
-The **Grid Dimensions** section determines the locations of the points that will be sampled. All values are in the work coordinate system.
+### Grid Dimensions
+This section determines the locations of the points that will be sampled. All values are in the work coordinate system.
 
 **Start** - defines the front left corner of the sample area<br>
 **Size** defines the X and Y dimensions of the sample area<br>
@@ -46,14 +50,18 @@ The **Grid Dimensions** section determines the locations of the points that will
 **Probe Point Count** - how many points to have on the X and Y axis. X and Y don’t need to be the same number, or even proportionally similar to the dimensions. Use more points in the dimension that is expected to be more curvy<br>
 **Anchor point** - defines a point where the base Z value will be measured. It doesn’t have to be inside the grid area. It has to be the same spot where later the tool will be zeroed.
 
-The **Z Probe Settings** section controls the probing process.
+> **Note:** If a heightmap already exists, changing any of the settings in the **Grid Dimensions** section will clear it.
+
+### Z Probe Settings
+This section controls the probing process.
 
 **Seek** - how far down the probe will travel to attempt to contact the surface<br>
 **Feed** - how fast the probe will travel. Slower speed produces more accurate result. Too fast speed can damage the probe or the material<br>
 **Retract** - how far the probe will retract before moving to the next point. This should be larger than the curvature of the surface to avoid collisions<br>
 **Horizontal Move** - how fast the probe will move between points. If you are certain that the retract distance is large enough to clear all obstacles, then this can be as fast as the machine’s rapid speed. If a collision is probable, keep the speed lower. The process will be aborted if the probe encounters a contact during the horizontal move
 
-The **Toolpath Settings** section control how the G-code will be processed when applying the heightmap data. The process needs to split arcs and long linear moves into small segments that will follow the surface. Smaller segments will be more accurate, but will produce longer G-code.
+### Toolpath Settings
+This section control how the G-code will be processed when applying the heightmap data. The process needs to split arcs and long linear moves into small segments that will follow the surface. Smaller segments will be more accurate, but will produce longer G-code.
 
 **Min segment length** - this is the minimum length, beyond which a segment will not be further subdivided<br>
 **Z Threshold** - how accurately the toolpath should follow the surface<br>
