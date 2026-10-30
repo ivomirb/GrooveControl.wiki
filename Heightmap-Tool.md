@@ -1,3 +1,7 @@
+The **Heightmap Tool** helps with milling on a curved or uneven surface. It uses a probe to measure the height of the surface at multiple points and then applies that information to modify the G-code.
+
+This is useful for example when engraving a PCB where the depth of cut is critical to producing accurate results.
+
 https://github.com/user-attachments/assets/85695aba-1d5c-45d9-bdf9-e4de8156ee64
 
 ## The Process
