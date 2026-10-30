@@ -40,8 +40,6 @@ In case the cut involves multiple G-code files, just load them one at a time and
 > **Note:** The first few times you use this tool pay close attention to the cut and be ready to abort if something goes wrong.
 
 <br>
-<br>
-<br>
 
 ## Settings Reference
 
