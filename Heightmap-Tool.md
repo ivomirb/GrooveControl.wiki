@@ -18,8 +18,8 @@ When everything is set up, jog the machine to the anchor location and click on *
 
 The probe will measure the height at the anchor location and then move from point to point to sample the entire grid.
 
-<video src="https://cnc.ibeltchev.com/videos/heightmap/heightmap.mp4" controls width="100%">
-  Your browser does not support the video tag.
+<video controls width="400">
+  <source src="https://cnc.ibeltchev.com/videos/heightmap/heightmap.mp4" type="video/mp4">
 </video>
 
 Once complete, the heightmap will show up in the 3D viewport.
