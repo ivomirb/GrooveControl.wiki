@@ -1,8 +1,10 @@
-The heightmap tool is enabled from the **Wizards & Tools** menu. This will add a new **Heightmap** button to the 3D view. You only need to do this once.
+The heightmap tool is originally hidden to stay out of the way. You can activate it from the **Wizards & Tools** menu. This will add a new **Heightmap** button to the 3D view. You only need to do this once.
 
 ## Workflow
 
-The process of using the heightmap tool normally goes like this. You create a G-code program that works on a flat surface. Use the top of the material as the Z origin. Place your material on the machine and establish the X and Y origin.
+The process of using the heightmap tool normally goes like this.
+
+You create a G-code program that works on a flat surface. Use the top of the material as the Z origin. Place your material on the machine and establish the X and Y origin.
 
 Then you determine the dimensions of the area that will be part of the heightmap. Click on Heightmap Settings. (see explanation of all settings in the last section). You can click on the Auto Size button to fill in the dimensions based on the size of the G-code.
 
