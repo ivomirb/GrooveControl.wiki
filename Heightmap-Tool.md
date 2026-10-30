@@ -1,12 +1,13 @@
-The heightmap tool is originally hidden to stay out of the way. You can activate it from the **Wizards & Tools** menu. This will add a new **Heightmap** button to the 3D view. You only need to do this once.
-
 https://github.com/user-attachments/assets/85695aba-1d5c-45d9-bdf9-e4de8156ee64
 
-## Workflow
+## The Process
+
+The heightmap tool is initially hidden to stay out of the way. You can activate it from the **Wizards & Tools** menu. This will add a new **Heightmap** button to the 3D view. You only need to do this once.
 
 The process of using the heightmap tool normally goes like this.
 
-You create a G-code program that works on a flat surface. **Use the top of the material as the Z origin!**
+You create a G-code program that works on a flat surface.
+> **Important:** Use the top of the material as the Z origin
 
 Place your material on the machine and establish the X and Y origin.
 
@@ -38,7 +39,14 @@ In case the cut involves multiple G-code files, just load them one at a time and
 
 > **Note:** The first few times you use this tool pay close attention to the cut and be ready to abort if something goes wrong.
 
-## Settings reference
+<br>
+<br>
+<br>
+
+## Settings Reference
+
+<br>
+
 ![Heightmap settings](https://github.com/ivomirb/GrooveControl/blob/master/docs/heightmap-settings.png)
  
 ### Grid Dimensions
@@ -50,7 +58,7 @@ This section determines the locations of the points that will be sampled. All va
 **Probe Point Count** - how many points to have on the X and Y axis. X and Y don’t need to be the same number, or even proportionally similar to the dimensions. Use more points in the dimension that is expected to be more curvy<br>
 **Anchor point** - defines a point where the base Z value will be measured. It doesn’t have to be inside the grid area. It has to be the same spot where later the tool will be zeroed.
 
-> **Note:** If a heightmap already exists, changing any of the settings in the **Grid Dimensions** section will clear it.
+> **Note:** If heightmap data already exists, changing any of the settings in the **Grid Dimensions** section will clear it.
 
 ### Z Probe Settings
 This section controls the probing process.
@@ -68,3 +76,5 @@ This section control how the G-code will be processed when applying the heightma
 **Arc Threshold** - when arcs are converted to series of linear moves, this controls how closely the lines will resemble the arc<br>
 **Apply To Rapids** - if this is checked, the rapid moves (the G0 commands) will also be subdivided to follow the surface. It should not be needed unless the surface is very uneven and the clearance height is very low<br>
 **Preserve original lines** - if this is checked, the original G-code commands will remain in the program as commented lines. This will enable the “Revert G-code changes” feature. Generally keep it on, unless you are dealing with a very large and complex G-code
+
+> **Note:** The settings from the **Grid Dimensions** and **Z Probe Settings** sections are saved in the heightmap file. The settings in the **Toolpath Settings** section are saved globally and will apply to all future heightmaps.
