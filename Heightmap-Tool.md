@@ -4,9 +4,11 @@ The heightmap tool is originally hidden to stay out of the way. You can activate
 
 The process of using the heightmap tool normally goes like this.
 
-You create a G-code program that works on a flat surface. Use the top of the material as the Z origin. Place your material on the machine and establish the X and Y origin.
+You create a G-code program that works on a flat surface. **Use the top of the material as the Z origin!**
 
-Then you determine the dimensions of the area that will be part of the heightmap. Click on Heightmap Settings. (see explanation of all settings in the last section). You can click on the Auto Size button to fill in the dimensions based on the size of the G-code.
+Place your material on the machine and establish the X and Y origin.
+
+Then you determine the dimensions of the area that will be part of the heightmap. Click on **Heightmap Settings** *(see explanation of all settings in the next section)*. You can click on the **Auto Size** button to fill in the dimensions based on the size of the G-code.
 
 Install the probe. If the material is metal, it is easiest to just use the endmill as a probe. Connect one electrode to the material and the other to the endmill. For non-conductive materials, you need a touch probe that detects mechanical contact.
 
@@ -16,17 +18,21 @@ When everything is set up, jog the machine to the anchor location and click on *
 
 The probe will measure the height at the anchor location and then move from point to point to sample the entire grid.
 
+<video src="https://cnc.ibeltchev.com/videos/heightmap/heightmap.mp4" controls width="100%">
+  Your browser does not support the video tag.
+</video>
+
 Once complete, the heightmap will show up in the 3D viewport.
 
-You can save the heightmap for later use, or load a previously created one. The file format is a regular CSV text file. You can view it in a text editor or Excel to view and modify the height values.
+You can save the heightmap for later use, or load a previously created one. The file format is a regular CSV text file. You can look at it in a text editor or Excel to see and adjust the height values.
 
 Once you are happy with the heightmap, click on the **Apply Heightmap** command. The G-code will be modified to follow the surface of the heightmap.
 
-Examine the final result before running it. Use the View button to toggle the heightmap, the grid, and other graphical elements that get in the way of inspecting the new toolpath.
+Examine the final result before running it. Use the **View** button in the corner to toggle the visibility of the heightmap, the grid, and other graphical elements that get in the way of inspecting the new toolpath.
 
 Install the cutting tool, in case it is different than the one used as a probe. Go to the anchor point and measure the Z height using your usual method (Z probe, use paper, whatever you usually do).
 
-Finally, start the program.
+Finally, run the job.
 
 The first few times you use this tool pay close attention to the cut and be ready to abort if something goes wrong.
 
