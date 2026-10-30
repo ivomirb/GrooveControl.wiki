@@ -60,7 +60,7 @@ This section determines the locations of the points that will be sampled. All va
 
 * **Probe Point Count** - how many points to have on the X and Y axis. X and Y don’t need to be the same number, or even proportionally similar to the dimensions. Use more points in the dimension that is expected to be more curvy
 
-* **Anchor point** - defines a point where the base Z value will be measured. It doesn’t have to be inside the grid area. It has to be the same spot where later the tool will be zeroed.
+* **Anchor Point** - defines a point where the base Z value will be measured. It doesn’t have to be inside the grid area. It has to be the same spot where later the tool will be zeroed.
 
 > **Note:** If heightmap data already exists, changing any of the settings in the **Grid Dimensions** section will clear it.
 
@@ -78,7 +78,7 @@ This section controls the probing process.
 ### Toolpath Settings
 This section control how the G-code will be processed when applying the heightmap data. The process needs to split arcs and long linear moves into small segments that will follow the surface. Smaller segments will be more accurate, but will produce longer G-code.
 
-* **Min segment length** - this is the minimum length, beyond which a segment will not be further subdivided
+* **Min Segment Length** - this is the minimum length, beyond which a segment will not be further subdivided
 
 * **Z Threshold** - how accurately the toolpath should follow the surface
 
@@ -86,6 +86,6 @@ This section control how the G-code will be processed when applying the heightma
 
 * **Apply To Rapids** - if this is checked, the rapid moves (the G0 commands) will also be subdivided to follow the surface. It should not be needed unless the surface is very uneven and the clearance height is very low
 
-* **Preserve original lines** - if this is checked, the original G-code commands will remain in the program as commented lines. This will enable the "Revert G-code changes" feature. Generally keep it on, unless you are dealing with a very large and complex G-code
+* **Preserve Original Lines** - if this is checked, the original G-code commands will remain in the program as commented lines. This will enable the "Revert G-code changes" feature. Generally keep it on, unless you are dealing with a very large and complex G-code
 
 > **Note:** The settings from the **Grid Dimensions** and **Z Probe Settings** sections are saved in the heightmap file. The settings in the **Toolpath Settings** section are saved globally and will apply to all future heightmaps.
