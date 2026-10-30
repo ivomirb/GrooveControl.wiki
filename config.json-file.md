@@ -8,4 +8,4 @@ The file is used to store user preferences that are generated at runtime (e.g. t
 
 **grblWaitResponse** - how long to wait for a response during initial handshake with the controller. The default is 1 second. Increase it if your controller is slow to respond
 
-**grblWaitReboot** - *(only for USB connection, not for WiFi)* if the first attempt to contact the controller fails, the software will send a reboot signal and wait for a period of time before attempting to communicate. The default is 2 seconds, which seems to be enough for most controllers. Some may need extra time to boot – for example to initialize the networking or other systems
+**grblWaitReboot** - *(only for USB connection, not for WiFi)* if the first attempt to contact the controller fails, the software will send a reboot signal and wait for a period of time before attempting to communicate. The default is 2 seconds, which seems to be enough for most controllers to reboot. Some may need extra time – for example to initialize the networking or other subsystems
