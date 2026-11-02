@@ -10,4 +10,4 @@ New features like the file history, origin history, a macro manager, a heightmap
 
 More major features are in the works or planned for future releases.
 
-[Notable improvements from the original OpenBuilds CONTROL](Changes-from-OpenBuilds-CONTROL)
+[Notable improvements from the original OpenBuilds CONTROL](../Changes-from-OpenBuilds-CONTROL)
