@@ -62,7 +62,7 @@
 * **Improvement:** Added ability to create a new macro from existing G-code or JavaScript file
 * **Improvement:** Added ability to automatically reload JavaScript macros from external files in development mode
 * **Improvement:** Enabled security isolation measures to prevent scripts from accessing the operating system
-* **Improvement:** A new 'safe mode' switch to [disable auto-start macros](Command-Line)
+* **Improvement:** A new 'safe mode' switch to disable auto-start macros
 
 ### **New Feature:** Heightmap Tool
 
