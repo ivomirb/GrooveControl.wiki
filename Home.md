@@ -1,4 +1,4 @@
-![alt](https://github.com/ivomirb/GrooveControl/blob/master/docs/groove-control-logo.png)
+![logo](https://github.com/ivomirb/GrooveControl/blob/master/docs/groove-control-logo.png)
 
 Groove Control is a G-code sender software for CNC machines running Grbl, GrblHAL, and FluidNC.
 
@@ -8,7 +8,7 @@ Every feature has been enhanced. Frustrating bugs and quirks have been fixed.
 
 New features like the file history, origin history, a macro manager, a heightmap tool, and a slick job simulator fit seamlessly into the existing design.
 
-![alt](https://github.com/ivomirb/GrooveControl/blob/master/docs/changes.png)
+![screenshot](https://github.com/ivomirb/GrooveControl/blob/master/docs/changes.png)
 
 More major features are in the works or planned for future releases.
 
