@@ -11,7 +11,7 @@ The Groove Control exe has a few useful command line parameters
 **-devMode** - Use when developing JavaScript macros. It does 2 things
 
 1. Allows JavaScript macros to use the node.js features like file system access and other modules. This lets you develop more powerful scripts, however it may also give malicious or buggy scripts access to the PC
-2. If a JavaScript macro starts with the line **// LOAD: \<file path\>**, then the contents of the macro will be loaded from that file on startup, and every time the macro is edited. This allows the script to be edited in a text editor instead of the tiny script text box. Remove the first line when you are done with development
+2. If a JavaScript macro starts with the line `// LOAD: <file path>`, then the contents of the macro will be loaded from that file on startup, and every time the macro is edited. This allows the script to be edited in a text editor instead of the tiny script text box. Remove the first line when you are done with development
 
 Dev mode can be permanently enabled from the [config.json](config.json-file) file.
 
