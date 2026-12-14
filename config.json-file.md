@@ -1,4 +1,4 @@
-The file is stored in the user settings directory for Groove Control. For Windows the file is located in `%APPDATA%\\GrooveControl`. For Linux it is in `Home/.config/GrooveControl`.
+The file is stored in the user settings directory for Groove Control. For Windows the file is located in `%APPDATA%\GrooveControl`. For Linux it is in `Home/.config/GrooveControl`.
 
 The file is used to store user preferences that are generated at runtime (e.g. the file history, tray icon settings, etc). It also includes some rarely changed parameters that can only be set by editing the file.
 
