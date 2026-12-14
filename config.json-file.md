@@ -13,3 +13,5 @@ The file is used to store user preferences that are generated at runtime (e.g. t
 **xyDeadzone1** - additional deadzone (in percent) for the XY joystick for the movement to start. It makes it easier to jog along a single axis.
 
 **xyDeadzone2** - *(should be >= xyDeadzone1)* once a movement starts along one axis, the second axis will be subject to this second deadzone. If it is larger than `xyDeadzone1`, it will further lock onto the initial movement axis. For example set `xyDeadzone1` to 10 and `xyDeadzone2` to 20 if you often prefer jogging along one axis instead of freely move on both X and Y
+
+> **Note:** Close Groove Control completely, even if it is minimized to the tray, before editing the file.
