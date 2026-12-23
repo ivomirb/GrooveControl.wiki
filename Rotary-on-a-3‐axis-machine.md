@@ -1,7 +1,5 @@
 *(This is a placeholder for an upcoming feature in v1.2.0)*
 
-## Rotary on a 3‐axis machine
-
 If your machine only has 3 axes - X, Y and Z, you can still connect a rotary module to it by reusing either X or Y.
 
 Using Y for this purpose is more common, which assumes the rotary axis is aligned with X. This configuration will be used in the text below. Swap X and Y if your rotary axis aligns with Y.
@@ -37,7 +35,8 @@ Since now the Y axis behaves like a rotary axis, you need to adjust the Grbl set
 
 2. Disable soft limits (setting `$20`). With the Y axis disconnected, you won't be able to home the machine so the soft limits will be wrong. It's best to disable them
 
-3. Set `$101`: Steps per mm. This is the most important setting. In the rotary case it represents steps per degree. Set it according to the rotary documentation. If you've already checked the **Connect Rotary to Y Motor** checkbox, the step calculator for setting $101 will work in rotary mode
+3. Set `$101`: Steps per mm. This is the most important setting. In the rotary case it represents steps per degree. Set it according to the rotary documentation. If you've already checked the **Connect Rotary to Y Motor** checkbox, the step calculator for setting $101 will work in rotary mode<br>
+  ![screenshot](https://github.com/ivomirb/GrooveControl/blob/master/docs/rotary-steps.png)
 
 4. Set `$111` and `$121`: Maximum speed and maximum acceleration. Set them according to the rotary documentation
 
